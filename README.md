@@ -41,7 +41,7 @@ CircleSense 是一个移动端优先的 H5 工具。用户上传对方的微信�
 
 ```bash
 # 克隆仓库
-git clone https://github.com/你的用户名/CircleSense.git
+git clone https://github.com/keselychen-dev/CircleSense.git
 cd CircleSense
 
 # 用浏览器打开即可
@@ -103,6 +103,10 @@ CircleSense/
 ├── prd.md        # 产品需求文档
 └── README.md     # 本文件
 ```
+
+## 仓库地址
+
+https://github.com/keselychen-dev/CircleSense
 
 ## License
 
